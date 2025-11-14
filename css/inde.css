@@ -1,0 +1,216 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #0e111f; 
+    color: #ffffff;
+}
+
+.weather-app {
+    width: 100%;
+}
+/* ======================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    background-color: #0e111f;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #0096ff;
+}
+
+/* ======================== */
+/* SEARCH SECTION */
+/* ======================== */
+
+.search-section {
+    width: 70%;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: #171c2f;
+    border-radius: 60px;
+    position: relative;
+}
+
+#city-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 20px 25px;
+    font-size: 20px;
+    color: white;
+}
+
+#search-toggle {
+    background-color: #0096ff;
+    border: none;
+    padding: 18px 35px;
+    border-radius: 45px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+#suggestions {
+    position: absolute;
+    top: 85px;
+    width: 100%;
+    left: 0;
+    background-color: #1c2338;
+    border-radius: 20px;
+    max-height: 230px;
+    overflow-y: auto;
+    display: none;
+    z-index: 99;
+}
+
+.suggestion-item {
+    padding: 14px 20px;
+    font-size: 18px;
+    color: #cccccc;
+    cursor: pointer;
+}
+
+.suggestion-item:hover {
+    background-color: #2d3552;
+}
+
+
+.forecast-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    width: 90%;
+    margin: 35px auto;
+}
+
+.card {
+    flex: 1;
+    min-width: 270px;
+    background-color: #171c2f;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #cccccc;
+}
+
+.city-title {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.temp-big {
+    font-size: 62px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+.error {
+    text-align: center;
+    margin-top: 10px;
+    color: #ff4444;
+    font-size: 18px;
+}
+
+
+
+/* Footer */
+.footer {
+    background: #262936;
+    color: #bfc1c8;
+    padding: 50px 20px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-section h3 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Social icons */
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    margin-right: 10px;
+    border-radius: 50%;
+    background: #1e202b;
+    color: #00c8ff;
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #009ad8;
+    color: white;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #3b3d4a;
+    margin-top: 30px;
+    padding-top: 15px;
+    color: #8e9097;
+}
+
+.social-links a {
+    text-decoration: none;}

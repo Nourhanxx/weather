@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+       <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/inde.css">
+</head>
+<body>
+
+
+    <!-- ====================================== -->
+     <div class="weather-app">
+    <nav class="navbar">
+        <div class="logo">Weather</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">Live cameras</a></li>
+            <li><a href="#">Photos</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="search-section">
+        <input type="text" id="city-input" placeholder="Find your location...">
+        <button id="search-toggle">Find</button>
+        <div id="suggestions"></div>
+    </div>
+
+    <div class="forecast-cards" id="weather-cards">
+        <!-- Forecast cards injected here -->
+    </div>
+    <div id="error-message" class="error"></div>
+</div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>WeatherApp</h3>
+                    <div style="flex:1; min-width:300px; margin-bottom:20px;">
+      <form style="display:flex; max-width:500px;">
+        <input type="email" placeholder="Enter your email to subscribe..."
+               style="flex:1; padding:12px 15px; border:none; border-radius:30px 0 0 30px; outline:none;" />
+        <button type="submit"
+                style="padding:12px 25px; background:#00a3e1; color:#fff; border:none; border-radius:0 30px 30px 0; cursor:pointer;">
+          Subscribe
+        </button>
+      </form>
+    </div>
+        
+            </div>
+            <div class="footer-section">
+           
+            </div>
+            <div class="footer-section">
+                
+                <div class="social-links">
+                  <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a> 
+                <a href="#"><i class="fa-brands fa-google"></i></a> 
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 WeatherApp. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+ <!-- ================================================================ -->
+      <script src="./js/index.js"></script>
+</body>
+</html>
